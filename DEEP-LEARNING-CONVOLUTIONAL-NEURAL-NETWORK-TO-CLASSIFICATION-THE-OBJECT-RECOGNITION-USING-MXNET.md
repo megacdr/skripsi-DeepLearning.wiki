@@ -1,5 +1,7 @@
-Case Study : Image Data of Keraton and Pesisir Batik Patterns
+Deep Learning in R 
 
+***
+Case Study : Image Data of Keraton and Pesisir Batik Patterns
 ***
 
 **ABSTRACT **
